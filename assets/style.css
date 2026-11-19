@@ -758,6 +758,16 @@ h3 {
   color: var(--accent);
 }
 
+.date-old {
+  display: block;
+  margin-bottom: 2px;
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  line-height: 1.2;
+  color: var(--muted);
+  text-decoration: line-through;
+}
+
 .date-list small {
   display: block;
   margin-top: 6px;
